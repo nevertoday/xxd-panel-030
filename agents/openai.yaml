@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-030"
-  short_description: "自然越界：用真实的叶片、花瓣、枝条、果实和树皮拼出照片主体，少量自然伸出色域"
+  short_description: "干花与枯树枝·色块破框构图·腊叶台纸：用真实的叶片、花瓣、枝条、果实和树皮拼出照片主体，少量自然伸出色域"
   default_prompt: "Use $xxd-panel-030 to turn my photo into Nature Unbound artwork."
 
 policy:

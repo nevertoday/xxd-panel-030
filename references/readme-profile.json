@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 030｜Nature Unbound: rebuilds the subject of a photo as an editorial illustration assembled from real, clearly recognisable natural materials — leaves, petals, twigs, fruit, seeds, grass stems, bark and dried leaves — using their own shapes, textures and irregular edges rather than cutting them into neat geometry or outlining them, set mostly inside a simple rectangular colour field or paper area (no drawn frame) with a few directional parts growing naturally past its edge, wide whitespace on a pale ground, only a few thin, loose black hand-drawn marks for eyes, mouth, small gestures or links, and a short title with a few tiny notes aligned to a twig or leaf. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-030 or asks for botanical collage illustration, pressed-leaf and petal art or natural-material assemblage from a photo.",
-  "short_description": "自然越界：用真实的叶片、花瓣、枝条、果实和树皮拼出照片主体，少量自然伸出色域",
+  "short_description": "干花与枯树枝·色块破框构图·腊叶台纸：用真实的叶片、花瓣、枝条、果实和树皮拼出照片主体，少量自然伸出色域",
   "zh-CN": {
-    "name": "自然越界",
+    "name": "干花与枯树枝·色块破框构图·腊叶台纸",
+    "old_name": "自然越界",
+    "open": "干树叶叠在一起，摸上去糙糙的，还带着毛边。它用真花瓣和枯枝，在素纸上拼出整张画面。",
+    "points": [
+      {
+        "title": "耳朵和树皮捅出框外",
+        "text": "大熊猫那张，它正歪头靠着树干。干树皮和黑叶耳朵斜着顶出了灰绿方块。方正版面被这么一顶，不像贴死的标本，倒像它真探出了头。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "窗框换成了细树枝",
+        "text": "车窗看海那张，黑乎乎的车厢不见了。窗框换成几根细树枝，座椅换成深绿大叶，窗外的海还是蓝的。暗车厢原本压在四周，换成素白纸和枝叶，整张就透气了。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "干花和枯枝纹理杂，负责抢眼；底下的无边框淡色方块专门托底，把散碎花叶拢住。写提示词时定好分工，让枝叶探出方块，别描黑边。",
+    "trick_prompt": "用真实干花瓣、枯叶和细枝拼合主体，保留天然色差与毛边，不描轮廓；无边框淡色方块托底，局部枝叶探出，极细黑线少量点缀。",
+    "when": "适合有明显骨架或大色块的照片：车窗外的海景、树干旁的动物，或动作利落的人像。",
     "tagline": "用真实的叶片、花瓣、枝条、果实、种子、草茎和树皮，把照片主体重新拼出来。",
     "look": "主体由清晰可辨的天然材料拼合而成，直接利用叶片、花瓣、果实和枯枝本来的形状、纹理、色差和不规则边缘，不切成规整几何，也不用插画轮廓包住；你既认得出原来的主体，也看得清它是植物拼成的。画面有一块简洁的矩形色域或纸面区域，但不画完整边框，主体大部分在里面，少量最有方向感的部分自然伸出边界，像植物恰好从版面里长出来。黑色线条只出现极少几笔，用于眼睛、嘴巴、细小动作或连接。背景是与原图协调的浅色，文字是一个短标题加几行微型注释，贴近色域边缘或顺着一根枝条的方向。",
     "traits": [
