@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 030｜Nature Unbound: rebuilds the subject of a photo as an editorial illustration assembled from real, clearly recognisable natural materials — leaves, petals, twigs, fruit, seeds, grass stems, bark and dried leaves — using their own shapes, textures and irregular edges rather than cutting them into neat geometry or outlining them, set mostly inside a simple rectangular colour field or paper area (no drawn frame) with a few directional parts growing naturally past its edge, wide whitespace on a pale ground, only a few thin, loose black hand-drawn marks for eyes, mouth, small gestures or links, and a short title with a few tiny notes aligned to a twig or leaf. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-030 or asks for botanical collage illustration, pressed-leaf and petal art or natural-material assemblage from a photo.",
+  "skill_description": "XXD Panel 030｜Dried Flora: rebuilds the subject of a photo as an editorial illustration assembled from real, clearly recognisable natural materials — leaves, petals, twigs, fruit, seeds, grass stems, bark and dried leaves — using their own shapes, textures and irregular edges rather than cutting them into neat geometry or outlining them, set mostly inside a simple rectangular colour field or paper area (no drawn frame) with a few directional parts growing naturally past its edge, wide whitespace on a pale ground, only a few thin, loose black hand-drawn marks for eyes, mouth, small gestures or links, and a short title with a few tiny notes aligned to a twig or leaf. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-030 or asks for botanical collage illustration, pressed-leaf and petal art or natural-material assemblage from a photo.",
   "short_description": "干花与枯树枝·色块破框构图·腊叶台纸：用真实的叶片、花瓣、枝条、果实和树皮拼出照片主体，少量自然伸出色域",
   "zh-CN": {
     "name": "干花与枯树枝·色块破框构图·腊叶台纸",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Nature Unbound",
+    "name": "Dried Flora · Frame-Breaking Composition · Herbarium Sheet",
+    "old_name": "Nature Unbound",
+    "open": "Layered dried leaves look rough to the touch, edges still ragged. Real petals and dead twigs build the whole picture on plain paper.",
+    "points": [
+      {
+        "title": "One ear and the bark push past the edge",
+        "text": "In the giant panda piece, the animal tilts its head against a tree trunk. Dried bark and one black-leaf ear push diagonally out of the grey-green block. That nudge keeps the boxy layout from feeling like a stuck-down specimen. Instead, the panda looks like it is poking its head right out.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "Thin twigs replace the window frame",
+        "text": "In the car-window sea view, the dark cabin is gone. A few thin twigs stand in for the window frame, large dark green leaves replace the seat, and the sea outside stays blue. The dark interior used to crowd in on all sides. Swapping it for plain white paper, twigs, and leaves lets the whole piece breathe.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Dried flowers and twigs have a busy texture, so they do the eye-catching work. A borderless pale colour block underneath anchors the layout and holds those scattered petals and leaves together. Spell out that split in your prompt: let a few twigs and leaves reach past the block in a frame-breaking composition, and skip any black outline.",
+    "trick_prompt": "Build the subject from real dried petals, dried leaves, and thin twigs, keeping their natural colour variations and irregular edges, with no outlines. Anchor it on a borderless pale colour block, with a few twigs and leaves extending past the edge for a frame-breaking composition, accented sparingly with very fine black lines.",
+    "when": "Best for photos with a clear structure or large colour blocks: a sea view through a car window, an animal beside a tree trunk, or a portrait with a crisp pose.",
     "tagline": "Rebuilds the subject of a photo from real leaves, petals, twigs, fruit, seeds, grass stems and bark.",
     "look": "The subject is assembled from clearly recognisable natural materials, using the real shapes, textures, colour variation and irregular edges of leaves, petals, fruit and dry twigs, never cut into neat geometry or wrapped in an illustrated outline; you recognise the original subject and can also see plainly that it is made of plants. A simple rectangular colour field or paper area organises the page without a drawn frame: most of the subject sits inside, while a few of its most directional parts grow naturally past the edge, as if the plants happened to spill out of the layout. Black line appears only in a few strokes, for eyes, a mouth, a small gesture or a link. The ground is a pale tone that suits the photo, and text is a short title with a few tiny notes near the field's edge or following the line of a twig.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "自然のはみ出し",
-    "tagline": "本物の葉、花びら、小枝、果実、種、草の茎、樹皮で、写真の主役を組み立て直します。",
+    "name": "ドライフラワーと枯れ枝・色面からはみ出す構図・標本台紙",
+    "old_name": "自然のはみ出し",
+    "open": "乾いた葉が重なり合い、ざらっとした手触りや毛羽立った縁まで残っています。本物の花びらと枯れ枝を使い、無地の紙の上に1枚の絵を組み上げるスタイルです。",
+    "points": [
+      {
+        "title": "色面から突き出す耳と樹皮",
+        "text": "パンダが首を傾げて木の幹にもたれている1枚です。乾いた樹皮と黒い葉の耳が、灰緑色の色面から斜めにはみ出しています。整った四角をこうして崩すだけで、貼り付けた標本ではなく、本当に顔を出しているように見えます。",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "細い枝に置き換えた窓枠",
+        "text": "車窓から海を見る1枚では、真っ暗だった車内がまるごと消えています。窓枠は数本の細い枝に、座席は深い緑の大きな葉に置き換わり、外の海は青いままです。まわりを重く覆っていた暗い車内を、無地の白い紙と枝葉に替えたおかげで、画面全体にすっと風が通るような抜け感が出ました。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "ドライフラワーと枯れ枝は質感が複雑で目を引くので、主役にします。その下に枠線のない淡い色面を土台として敷くと、散らばりがちな花や葉がぎゅっとまとまります。プロンプトではこの役割分担をはっきりさせ、枝葉が色面からはみ出すように指示し、黒い輪郭線は描かせません。",
+    "trick_prompt": "本物の乾いた花びら、枯れ葉、細い枝で被写体を組み上げ、自然な色の違いと毛羽立った縁を残し、輪郭線は描かない。枠線のない淡い四角い色面を下地に敷き、一部の枝葉をその色面からはみ出させ、極細の黒い線を少量だけ添える。",
+    "when": "はっきりした骨組みや大きな色面がある写真に向いています。車窓から見える海、木の幹のそばの動物、すっきりしたポーズの人の写真などです。",
+    "tagline": "本物の葉、花びら、小枝、果実、種、草の茎、樹皮を使い、写真の被写体を組み直します。",
     "look": "主役は見てすぐそれとわかる天然素材を組み合わせてつくります。葉、花びら、果実、枯れ枝がもともと持つ形、模様、色の差、不規則な縁をそのまま生かし、整った幾何学形に切ったり、イラストの輪郭で囲んだりはしません。元の主役だとわかると同時に、植物でできていることもはっきり見えます。画面にはシンプルな長方形の色面か紙の領域がありますが、枠線は描きません。主役の大部分はその中にあり、いちばん方向性のある部分だけが自然に境界の外へ伸び、植物がたまたま誌面から生え出したように見えます。黒い線はほんの数筆だけで、目、口、小さなしぐさ、つなぎに使います。背景は写真に合う淡い色で、文字は短いタイトルとごく小さな注記を数行、色面の縁の近くや小枝の向きに沿わせて置きます。",
     "traits": [
       "葉と花びら",
       "小枝と果実",
       "自然素材",
-      "はみ出し",
-      "編集的な余白"
+      "色面からのはみ出し",
+      "エディトリアルな余白"
     ],
     "good": [
       "輪郭のわかりやすい動物：鳥、キツネ、猫、魚",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "자연의 경계 넘기",
-    "tagline": "진짜 잎, 꽃잎, 잔가지, 열매, 씨앗, 풀줄기, 나무껍질로 사진의 주인공을 다시 짜 맞춥니다.",
+    "name": "마른 꽃과 가지 · 프레임을 벗어나는 구도 · 표본지",
+    "old_name": "자연의 경계 넘기",
+    "open": "마른 잎을 겹쳐 놓아 손끝에 거칠게 닿고, 가장자리도 다듬지 않은 듯 살아 있어요. 진짜 꽃잎과 마른 가지로 민무늬 종이 위에 그림 전체를 짜맞췄어요.",
+    "points": [
+      {
+        "title": "귀와 나무껍질이 프레임 밖으로",
+        "text": "판다 그림을 보면 고개를 갸웃한 채 나무줄기에 기대고 있어요. 검은 잎으로 만든 귀와 마른 나무껍질이 회녹색 사각형 밖으로 비스듬히 삐져나와 있어요. 반듯한 레이아웃을 이렇게 툭 밀고 나오니, 납작하게 붙여 둔 표본 같지 않고 정말 고개를 쑥 내민 것처럼 보여요.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "창틀 대신 가는 나뭇가지",
+        "text": "차창 밖으로 바다를 보는 그림에서는 시커먼 차 안이 사라졌어요. 창틀은 가는 나뭇가지 몇 개로, 좌석은 짙은 초록색 큰 잎으로 바꿨는데 창밖 바다는 여전히 파래요. 원래는 어두운 차 안이 사방에서 짓누르고 있었는데, 하얀 종이와 가지, 잎으로 바꾸니 그림 전체가 한결 트여 보여요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "마른 꽃과 가지는 질감이 복잡해서 시선을 끄는 역할을 해요. 그 아래 깐 테두리 없는 연한 색면은 밑바탕이 되어 흩어지기 쉬운 꽃잎과 잎을 한데 모아 주죠. 프롬프트를 쓸 때 이렇게 역할을 나눠 두고, 프레임을 벗어나는 구도로 가지와 잎이 색면 밖으로 뻗어 나오게 하세요. 검은색 윤곽선은 그리지 않는 게 핵심이에요.",
+    "trick_prompt": "실제 마른 꽃잎과 마른 잎, 가는 나뭇가지로 주 피사체를 조합함. 천연 색상 차이와 불규칙한 가장자리는 그대로 살리고, 윤곽선은 그리지 않음. 테두리 없는 연한 사각형 색면을 밑바탕으로 깔고, 가지와 잎 일부가 프레임을 벗어나는 구도로 배치하며, 아주 가는 검은색 선을 극소량만 더함.",
+    "when": "뼈대가 뚜렷하거나 큰 색면이 있는 사진에 잘 어울려요. 차창 밖 바다 풍경, 나무줄기 옆의 동물, 동작이 깔끔한 인물 사진이 좋아요.",
+    "tagline": "진짜 잎, 꽃잎, 가지, 열매, 씨앗, 풀줄기, 나무껍질로 사진 속 피사체를 다시 짜맞춥니다.",
     "look": "주인공은 한눈에 알아볼 수 있는 천연 재료를 맞추어 만듭니다. 잎, 꽃잎, 열매, 마른 가지가 본래 지닌 모양, 무늬, 색 차이, 불규칙한 가장자리를 그대로 살리고, 반듯한 기하 도형으로 자르거나 일러스트 윤곽선으로 감싸지 않습니다. 원래 주인공을 알아볼 수 있으면서 식물로 만들어졌다는 것도 분명히 보입니다. 화면에는 간결한 직사각형 색면이나 종이 영역이 있지만 테두리는 그리지 않습니다. 주인공 대부분은 그 안에 있고, 방향감이 가장 강한 일부만 자연스럽게 경계 밖으로 뻗어, 식물이 마침 지면에서 자라 나온 듯 보입니다. 검은 선은 몇 획만 쓰며 눈, 입, 작은 몸짓, 연결에 씁니다. 배경은 사진과 어울리는 연한 색이고, 글자는 짧은 제목과 아주 작은 메모 몇 줄로 색면 가장자리 가까이나 잔가지 방향을 따라 둡니다.",
     "traits": [
       "잎과 꽃잎",
-      "잔가지와 열매",
-      "천연 재료",
-      "경계 넘기",
-      "편집 여백"
+      "가지와 열매",
+      "자연 소재",
+      "프레임을 벗어나는 구도",
+      "에디토리얼 여백"
     ],
     "good": [
       "윤곽이 알아보기 쉬운 동물: 새, 여우, 고양이, 물고기",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "طبيعة بلا حدود",
-    "tagline": "يعيد بناء عنصر الصورة من أوراق شجر وبتلات وأغصان وثمار وبذور وسيقان عشب ولحاء حقيقية.",
+    "name": "زهور وأغصان جافة · تكوين يخترق الإطار · ورقة عينات نباتية",
+    "old_name": "طبيعة بلا حدود",
+    "open": "أوراق شجر جافة تتراكب بملمس خشن وحواف غير منتظمة. يركّب هذا الأسلوب الصورة كاملةً من بتلات حقيقية وأغصان جافة على ورق سادة.",
+    "points": [
+      {
+        "title": "الأذن واللحاء يبرزان خارج المستطيل",
+        "text": "في صورة الباندا، يميل برأسه مستنداً إلى جذع شجرة. يبرز اللحاء الجاف والأذن المصنوعة من ورقة شجر سوداء خارج المستطيل الأخضر الرمادي بشكل مائل. هذا البروز يكسر صرامة التكوين المستطيل، فلا تبدو الصورة كعينة ملصقة ثابتة، بل كأن الباندا أطلّ برأسه فعلاً.",
+        "sample": "sample-02.jpg"
+      },
+      {
+        "title": "أغصان رفيعة بدل إطار النافذة",
+        "text": "في صورة البحر من نافذة السيارة، اختفى داخلها المظلم. تحوّل إطار النافذة إلى بضعة أغصان رفيعة، والمقعد إلى أوراق شجر كبيرة خضراء داكنة، وبقي البحر خارج النافذة أزرق. كان هذا الظلام يضغط على الصورة من الجوانب الأربعة، فلما حلّ محلّه ورق أبيض سادة وأغصان وأوراق شجر، صارت الصورة أخفّ وأكثر رحابةً.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "ملامس الزهور المجففة والأغصان الجافة كثيرة وتلفت النظر، فيسندها من الخلف مستطيل فاتح بلا إطار ويجمع الأوراق والبتلات المتناثرة. عند كتابة الموجّه، حدّد توزيع الأدوار هذا بوضوح، ودع جزءاً من الأغصان والأوراق يمتد خارج المستطيل، من دون رسم خطوط خارجية سوداء.",
+    "trick_prompt": "ركّب الموضوع من بتلات مجففة حقيقية وأوراق شجر جافة وأغصان رفيعة، مع الحفاظ على فروق الألوان الطبيعية والحواف غير المنتظمة، ومن دون رسم خطوط خارجية. ضع خلف الموضوع مستطيلاً أو مربعاً فاتحاً بلا إطار ليسنده، مع امتداد جزء من الأغصان والأوراق خارجه، ولمسات قليلة من خطوط سوداء رفيعة جداً.",
+    "when": "يناسب الصور ذات الهيكل الواضح أو الكتل اللونية الكبيرة: منظر البحر خارج نافذة السيارة، أو حيوان بجانب جذع شجرة، أو صورة لشخص بحركة واضحة.",
+    "tagline": "يعيد تركيب موضوع الصورة من أوراق شجر وبتلات وأغصان وثمار وبذور وسيقان عشب ولحاء، كلها حقيقية.",
     "look": "يُركَّب العنصر من مواد طبيعية واضحة يمكن التعرّف عليها، مستفيداً من الأشكال الحقيقية لأوراق الشجر والبتلات والثمار والأغصان الجافة وملمسها وتفاوت ألوانها وحوافها غير المنتظمة، من دون قصّها إلى أشكال هندسية مرتبة ولا إحاطتها بخطوط مرسومة؛ فتعرف العنصر الأصلي وترى بوضوح أنه مصنوع من النبات. تنظّم الصفحةَ مساحةٌ لونية مستطيلة بسيطة أو منطقة ورقية بلا إطار مرسوم: يقع معظم العنصر داخلها، وتمتد بعض أجزائه الأكثر اتجاهاً خارج حدها بشكل طبيعي، كأن النبات خرج من التصميم مصادفة. لا يظهر الخط الأسود إلا في ضربات قليلة للعينين أو الفم أو حركة صغيرة أو وصلة. الأرضية لون فاتح يلائم الصورة، والنص عنوان قصير مع ملاحظات صغيرة قليلة قرب حافة المساحة أو في اتجاه غصن.",
     "traits": [
-      "أوراق وبتلات",
+      "أوراق شجر وبتلات",
       "أغصان وثمار",
       "مواد طبيعية",
-      "تجاوز الحافة",
-      "فراغ تحريري"
+      "اختراق الإطار",
+      "مساحة بيضاء تحريرية"
     ],
     "good": [
       "حيوانات سهلة الحدود: طائر، ثعلب، قطة، سمكة",

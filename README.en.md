@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 030｜Nature Unbound
+# XXD Panel 030｜Dried Flora · Frame-Breaking Composition · Herbarium Sheet
 
 **Rebuilds the subject of a photo from real leaves, petals, twigs, fruit, seeds, grass stems and bark.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+Layered dried leaves look rough to the touch, edges still ragged. Real petals and dead twigs build the whole picture on plain paper.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><a href="https://x.com/xiaoxiaodong01/status/2090464374188310979"><img src="./assets/examples/sample-02.jpg" alt="One ear and the bark push past the edge"></a><br><strong>One ear and the bark push past the edge</strong><br>In the giant panda piece, the animal tilts its head against a tree trunk. Dried bark and one black-leaf ear push diagonally out of the grey-green block. That nudge keeps the boxy layout from feeling like a stuck-down specimen. Instead, the panda looks like it is poking its head right out.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Thin twigs replace the window frame"><br><strong>Thin twigs replace the window frame</strong><br>In the car-window sea view, the dark cabin is gone. A few thin twigs stand in for the window frame, large dark green leaves replace the seat, and the sea outside stays blue. The dark interior used to crowd in on all sides. Swapping it for plain white paper, twigs, and leaves lets the whole piece breathe.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Dried flowers and twigs have a busy texture, so they do the eye-catching work. A borderless pale colour block underneath anchors the layout and holds those scattered petals and leaves together. Spell out that split in your prompt: let a few twigs and leaves reach past the block in a frame-breaking composition, and skip any black outline.
+
+Copy this line:
+
+> Build the subject from real dried petals, dried leaves, and thin twigs, keeping their natural colour variations and irregular edges, with no outlines. Anchor it on a borderless pale colour block, with a few twigs and leaves extending past the edge for a frame-breaking composition, accented sparingly with very fine black lines.
+
+**When to use it:** Best for photos with a clear structure or large colour blocks: a sea view through a car window, an animal beside a tree trunk, or a portrait with a crisp pose.
+
+**Formerly:** Nature Unbound<br>**Keywords:** Leaves and petals · Twigs and fruit · Natural materials · Breaking the edge · Editorial whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 030 prompt.
 
-- **What it looks like:** The subject is assembled from clearly recognisable natural materials, using the real shapes, textures, colour variation and irregular edges of leaves, petals, fruit and dry twigs, never cut into neat geometry or wrapped in an illustrated outline; you recognise the original subject and can also see plainly that it is made of plants. A simple rectangular colour field or paper area organises the page without a drawn frame: most of the subject sits inside, while a few of its most directional parts grow naturally past the edge, as if the plants happened to spill out of the layout. Black line appears only in a few strokes, for eyes, a mouth, a small gesture or a link. The ground is a pale tone that suits the photo, and text is a short title with a few tiny notes near the field's edge or following the line of a twig.
-- **Keywords:** Leaves and petals · Twigs and fruit · Natural materials · Breaking the edge · Editorial whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
